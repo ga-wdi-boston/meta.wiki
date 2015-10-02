@@ -1,4 +1,6 @@
 Frequently-Asked Questions
 ==========================
 
-* [[What is the difference between arguments, parameters, variables, and values? | ArgsParamsVarsVals]]
+1. [[How do I submit practice assignments? | Practice]]
+1. [[How do I submit assessments? | Assessments]]
+1. [[What is the difference between arguments, parameters, variables, and values? | ArgsParamsVarsVals]]
