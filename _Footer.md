@@ -1,0 +1,1 @@
+Copyright (c) 2015 General Assembly, Inc. | [[LICENSE|LICENSE]]
