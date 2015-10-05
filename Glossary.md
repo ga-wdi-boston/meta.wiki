@@ -21,7 +21,7 @@ issue
 
 pull request
 ------------
-The mechanism by which contributions made on a [fork](#fork) are submitted for review by the [upstream](#upstream) maintainer(s). If the changes are accepted, they are merged into upstream. If more work is needed, a discussion may follow in the pull request, similarly to how developers communicate in an [issue](#issue).
+A pull request (PR) is the mechanism by which contributions made on a [fork](#fork) are submitted for review by the [upstream](#upstream) maintainer(s). If the changes are accepted, they are merged into upstream. If more work is needed, a discussion may follow in the pull request, similarly to how developers communicate in an [issue](#issue).
 
 * [[How do I issue a pull request? | PullRequest]]
 
