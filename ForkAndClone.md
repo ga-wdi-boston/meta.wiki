@@ -1,3 +1,6 @@
+How do I fork and clone a repository?
+=====================================
+
 1. Fork the repository.
     
     <img width="650" alt="ga-wdi-boston_meta" src="https://cloud.githubusercontent.com/assets/388761/10289480/724c1d56-6b6c-11e5-9c34-cf0138658d0c.png">
