@@ -1,3 +1,4 @@
+```
 Source code distributed under the MIT license. Text and ther assets copyright
 General Assembly, Inc., all rights reserved.
 
@@ -44,3 +45,4 @@ USA
 +1 (917) 722-0237
 
 --------------------------------------------------------------------------------
+```
