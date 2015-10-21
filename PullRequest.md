@@ -23,5 +23,3 @@ Once you've pushed some changes to your fork on GitHub...
 1. If successful, the pull request should have an [[issue | Glossary#issue]] number. **Do not** do anything else. Close the browser tab or window.
 
     <img width="650" alt="leave_my_mark_by_jrhorn424_ _pull_request__13_ _ga-wdi-boston_meta" src="https://cloud.githubusercontent.com/assets/388761/10291054/a5f1e3e4-6b75-11e5-9c4b-d1530b1c3225.png">
-
-
