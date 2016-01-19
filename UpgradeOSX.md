@@ -1,9 +1,9 @@
 # Should I upgrade OS X? How?
 
-Do not upgrade OS X without a consultant's approval. Note than an [[update |
-Glossary#update]] is different from an [[upgrade | Glossary#upgrade]]. If
-Software Update asks you to download a new verion of OS X, and that version has
-a new name, consider it an upgrade.
+Do not upgrade OS X without a consultant's approval. Note than an
+[[update | Glossary#update]] is different from an
+[[upgrade | Glossary#upgrade]]. If Software Update asks you to download a new
+verion of OS X, and that version has a new name, consider it an upgrade.
 
 Do not install versions of OS X with new names during the cohort.
 
