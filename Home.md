@@ -11,6 +11,7 @@ our [[wishlist | TODO]]? We'd love to have your help!
 ## Frequently-Asked Questions
 
 -   [[I'm new to WDI. What should I know? | DeveloperMindset]]
+-   [[Should I upgrade OS X? How? | UpgradeOSX]]
 -   [[How do I fork and clone a repository? | ForkAndClone]]
 -   [[How do I issue a pull request? | PullRequest]]
 -   [[How do I submit practice assignments? | Practice]]
