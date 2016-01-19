@@ -20,6 +20,24 @@ how developers communicate in an [issue](#issue).
 
 -   [[How do I issue a pull request? | PullRequest]]
 
+## semantic versions
+
+## update
+
+An update can refer to a minor software update. Under [semantic
+versioning](#semantic-versions), minor and patch releases are considered "minor
+updates".
+
+An update can also refer to the process of updating a cached list, as in `brew
+update` or `apt-get update`.
+
+## upgrade
+
+An upgrade is the process of replacing old software with a new version. In some
+cases, upgrading minor versions is called an [update](#update).
+
+Under [semantic versioning](#semantic-versions), major releases are upgrades.
+
 ## upstream
 
 Refers to the parent of a fork. After you [fork](#fork), "upstream" refers to
