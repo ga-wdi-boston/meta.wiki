@@ -16,5 +16,6 @@ our [[wishlist | TODO]]? We'd love to have your help!
 -   [[How do I submit practice assignments? | Practice]]
 -   [[How do I submit diagnostics? | Diagnostics]]
 -   [[How do I update a fork? | UpdateFork]]
+-   [[How do I update my pull request? | UpdatePullRequest]]
 -   [[What is the difference between arguments, parameters, variables, and
     values? | ArgsParamsVarsVals]]
