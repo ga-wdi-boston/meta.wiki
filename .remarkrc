@@ -9,6 +9,7 @@
       "code-block-style": "fenced",
       "heading-style": "atx",
       "list-item-spacing": false,
+      "no-heading-punctuation": ",;:!",
       "no-html": false,
       "no-shortcut-reference-link": false,
       "no-undefined-references": false,
