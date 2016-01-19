@@ -5,8 +5,9 @@ Knowledge base and forum for
 
 To discuss a new topic, open an [issue](https://github.com/ga-wdi-boston/meta/issues).
 
-[[Contributions | CONTRIBUTING]] are welcome! Why not start with something from
-our [[wishlist | TODO]]? We'd love to have your help!
+[[Contributions | CONTRIBUTING]] are welcome! Why not start by filing an
+[issue](https://github.com/ga-wdi-boston/meta/issues)? We'd love to have your
+help!
 
 ## Frequently-Asked Questions
 
@@ -18,5 +19,4 @@ our [[wishlist | TODO]]? We'd love to have your help!
 -   [[How do I submit diagnostics? | Diagnostics]]
 -   [[How do I update a fork? | UpdateFork]]
 -   [[How do I update my pull request? | UpdatePullRequest]]
--   [[What is the difference between arguments, parameters, variables, and
-    values? | ArgsParamsVarsVals]]
+-   [[What is the difference between arguments, parameters, variables, and values? | ArgsParamsVarsVals]]
