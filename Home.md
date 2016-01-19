@@ -1,6 +1,7 @@
 # ga-wdi-boston/meta.wiki
 
-Knowledge base and forum for [WDI](https://generalassemb.ly/education/web-development-immersive) in Boston. 
+Knowledge base and forum for
+[WDI](https://generalassemb.ly/education/web-development-immersive) in Boston.
 
 To discuss a new topic, open an [issue](https://github.com/ga-wdi-boston/meta/issues).
 
@@ -9,9 +10,10 @@ our [[wishlist | TODO]]? We'd love to have your help!
 
 ## Frequently-Asked Questions
 
-1. [[I'm new to WDI. What should I know? | DeveloperMindset]]
-1. [[How do I fork and clone a repository? | ForkAndClone]]
-1. [[How do I issue a pull request? | PullRequest]]
-1. [[How do I submit practice assignments? | Practice]]
-1. [[How do I submit diagnostics? | Diagnostics]]
-1. [[What is the difference between arguments, parameters, variables, and values? | ArgsParamsVarsVals]]
+1.  [[I'm new to WDI. What should I know? | DeveloperMindset]]
+1.  [[How do I fork and clone a repository? | ForkAndClone]]
+1.  [[How do I issue a pull request? | PullRequest]]
+1.  [[How do I submit practice assignments? | Practice]]
+1.  [[How do I submit diagnostics? | Diagnostics]]
+1.  [[What is the difference between arguments, parameters, variables, and
+    values? | ArgsParamsVarsVals]]
