@@ -10,11 +10,11 @@ our [[wishlist | TODO]]? We'd love to have your help!
 
 ## Frequently-Asked Questions
 
-1.  [[I'm new to WDI. What should I know? | DeveloperMindset]]
-1.  [[How do I fork and clone a repository? | ForkAndClone]]
-1.  [[How do I issue a pull request? | PullRequest]]
-1.  [[How do I submit practice assignments? | Practice]]
-1.  [[How do I submit diagnostics? | Diagnostics]]
-1.  [[How do I update a fork? | UpdateFork]]
-1.  [[What is the difference between arguments, parameters, variables, and
+-   [[I'm new to WDI. What should I know? | DeveloperMindset]]
+-   [[How do I fork and clone a repository? | ForkAndClone]]
+-   [[How do I issue a pull request? | PullRequest]]
+-   [[How do I submit practice assignments? | Practice]]
+-   [[How do I submit diagnostics? | Diagnostics]]
+-   [[How do I update a fork? | UpdateFork]]
+-   [[What is the difference between arguments, parameters, variables, and
     values? | ArgsParamsVarsVals]]
