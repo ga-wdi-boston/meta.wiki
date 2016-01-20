@@ -6,7 +6,8 @@
 1.   [[Fork and clone | ForkAndClone]] the diagnostic repository.
 1.   Change into the new directory.
 1.   Create and checkout a branch named `response`.
-    ```
+
+    ```sh
     git branch response
     git checkout response
 
@@ -23,7 +24,9 @@
 ## After working on the diagnostic, before time runs out...
 
 1.   Push your changes to your fork.
-    ```
+
+    ```sh
     git push -u origin
     ```
+
 1.   [[Issue a pull request | PullRequest]] from your `response` branch to the upstream `master` branch.
