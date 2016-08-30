@@ -5,8 +5,8 @@ PRs are merged, causing a conflict with your own. One of the steps for
 [[resolving this conflict | UpdatePullRequest]] is to update your [[fork |
 Glossary#fork]] with the latest changes from [[upstream | Glossary#upstream]].
 
-1.   Navigate to the parent gitHub repository (in WDI this will belong to ga-wdi-boston). Grab the ![SSH link](http://i.imgur.com/eAUKKsQ.png), and open terminal.
-2.   Navigate to the correct directory (in this example we're using the `jquery-ajax-delete` repo).
+1.   Navigate to the parent gitHub repository (in WDI this will belong to ga-wdi-boston). Grab the ![SSH link](http://i.imgur.com/eAUKKsQ.png).
+2.   Open terminal, and navigate to the correct directory (in this example we're using the `jquery-ajax-delete` repo).
 3.   Type the command `git remote add upstream git@github.com:ga-wdi-boston/<insert repo name here>`. For this example, we're using `git remote add upstream git@github.com:ga-wdi-boston/jquery-ajax-delete.git`.
 4.   `git remote -v` will confirm you've added the correct upstream repo.
 5.   Run the command `git fetch upstream`.
