@@ -12,7 +12,7 @@ Glossary#fork]] with the latest changes from [[upstream | Glossary#upstream]].
 5.   Run the command `git fetch upstream`.
 6.   Run the `git pull upstream master` to pull and rebase the upstream master branch
 7.   IF you get merge conflicts, seek help from a consultant. 
-**8.   DANGER ZONE!! For consultants ONLY!!! Do not go passed this point if you do not know what you're doing!!!**
+8.   **DANGER ZONE!! For consultants ONLY!!! Do not go passed this point if you do not know what you're doing!!!**
 9.   Run `git rebase --abort` then `git log`. 
 10.  Find the last commit that diverges from upstream (the last one that was pushed and merged into master on gitHub), and copy that commit SHA. 
 11.  If you want to save your current commits that ARE out of sync you can run `git checkout -b <new-branch-name>` and those commits will be saved there (yes, we're about to blow away commits on `master`).
