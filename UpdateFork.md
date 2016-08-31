@@ -11,7 +11,7 @@ Glossary#fork]] with the latest changes from [[upstream | Glossary#upstream]].
 4.   `git remote -v` will confirm you've added the correct upstream repo.
 5.   Run the command `git fetch upstream`.
 6.   Run the `git pull upstream master` to pull and rebase the upstream master branch
-7.   IF you get merge conflicts, seek help from a consultant. 
+7.   IF you get merge conflicts, seek help from a consultant. If this is `6.` was successful, all you need to do is update your origin by typing `git push origin`
 8.   **DANGER ZONE!! For consultants ONLY!!! Do not go passed this point if you do not know what you're doing!!!**
 9.   Run `git rebase --abort` then `git log`. 
 10.  Find the last commit that diverges from upstream (the last one that was pushed and merged into master on gitHub), and copy that commit SHA. 
